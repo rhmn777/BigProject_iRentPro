@@ -76,8 +76,8 @@
 </div>
 
 <!-- Active Rentals & 4 CRUD Quick Links -->
-<div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-    <div class="lg:col-span-2 bg-white rounded-3xl border border-zinc-200/80 p-5 sm:p-6 shadow-sm">
+
+    <div class="lg:col-span-2 bg-white rounded-3xl border border-zinc-200/80 p-5 sm:p-6 shadow-sm w-full">
         <div class="flex items-center justify-between mb-4">
             <div>
                 <h3 class="text-base sm:text-lg font-bold">Sewa Aktif & Jadwal Pengembalian</h3>
@@ -117,7 +117,6 @@
         </div>
     </div>
 
-</div>
 
 <!-- Available Units Catalog -->
 <div class="bg-white rounded-3xl border border-zinc-200/80 p-5 sm:p-6 shadow-sm">
