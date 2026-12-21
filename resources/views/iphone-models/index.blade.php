@@ -1,5 +1,5 @@
 @extends('layouts.app')
-@section('page_title', 'CRUD 1 — Model & Tarif Sewa')
+@section('page_title', 'Model & Tarif Sewa')
 @section('page_subtitle', 'Kelola daftar seri iPhone, kapasitas penyimpanan, tarif harian, dan uang jaminan.')
 
 @section('content')

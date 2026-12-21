@@ -1,5 +1,5 @@
 @extends('layouts.app')
-@section('page_title', 'CRUD 2 — Unit Fisik iPhone')
+@section('page_title', 'Unit Fisik iPhone')
 @section('page_subtitle', 'Kelola kode unit, nomor IMEI, kondisi Battery Health, dan status ketersediaan.')
 
 @section('content')
@@ -14,7 +14,7 @@
                 <option value="disewa" {{ $status === 'disewa' ? 'selected' : '' }}>Sedang Disewa</option>
                 <option value="perawatan" {{ $status === 'perawatan' ? 'selected' : '' }}>Perawatan</option>
             </select>
-            <button type="submit" class="px-4 py-2.5 rounded-2xl text-sm font-semibold bg-zinc-900 hover:bg-zinc-800 text-white">Filter</button>
+            <button type="submit" class="px-4 py-2.5 rounded-2xl text-sm font-semibold bg-zinc-900 hover:bg-zinc-800 text-white">Cari</button>
         </form>
         <a href="{{ route('iphone-units.create') }}" class="px-4 py-2.5 rounded-2xl text-sm font-semibold bg-sky-600 hover:bg-sky-700 text-white text-center">+ Tambah Unit Fisik</a>
     </div>

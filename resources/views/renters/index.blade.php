@@ -1,5 +1,5 @@
 @extends('layouts.app')
-@section('page_title', 'CRUD 3 — Data Penyewa')
+@section('page_title', 'Data Penyewa')
 @section('page_subtitle', 'Kelola identitas penyewa, kontak WhatsApp, dan dokumen jaminan.')
 
 @section('content')

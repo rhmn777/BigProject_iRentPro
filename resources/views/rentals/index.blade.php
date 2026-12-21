@@ -1,5 +1,5 @@
 @extends('layouts.app')
-@section('page_title', 'CRUD 4 — Transaksi Sewa & Pengembalian')
+@section('page_title', 'Transaksi Sewa & Pengembalian')
 @section('page_subtitle', 'Catat penyewaan baru, kalkulasi durasi otomatis, dan proses pengembalian unit.')
 
 @section('content')
@@ -14,7 +14,7 @@
                 <option value="terlambat" {{ $status === 'terlambat' ? 'selected' : '' }}>Terlambat</option>
                 <option value="selesai" {{ $status === 'selesai' ? 'selected' : '' }}>Selesai</option>
             </select>
-            <button type="submit" class="px-4 py-2.5 rounded-2xl text-sm font-semibold bg-zinc-900 hover:bg-zinc-800 text-white">Filter</button>
+            <button type="submit" class="px-4 py-2.5 rounded-2xl text-sm font-semibold bg-zinc-900 hover:bg-zinc-800 text-white">Cari</button>
         </form>
         <a href="{{ route('rentals.create') }}" class="px-4 py-2.5 rounded-2xl text-sm font-semibold bg-emerald-600 hover:bg-emerald-700 text-white text-center">+ Buat Transaksi Sewa</a>
     </div>
