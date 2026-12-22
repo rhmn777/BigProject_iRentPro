@@ -96,7 +96,7 @@
                 </div>
 
                 <div>
-                    <p class="px-3 text-[11px] font-semibold uppercase tracking-wider text-zinc-400 mb-2">4 Modul CRUD</p>
+                    <p class="px-3 text-[11px] font-semibold uppercase tracking-wider text-zinc-400 mb-2"> Menu</p>
                     <div class="space-y-1.5">
                         <a href="{{ route('iphone-models.index') }}" class="flex items-center justify-between px-3.5 py-3 rounded-2xl text-sm font-semibold transition {{ request()->routeIs('iphone-models.*') ? 'bg-zinc-900 text-white' : 'text-zinc-600 hover:bg-zinc-100' }}">
                             <span>Model & Tarif</span>
@@ -117,7 +117,7 @@
             <div class="p-4 border-t border-zinc-200/70 flex items-center justify-between gap-2">
                 <div class="min-w-0">
                     <p class="text-xs font-bold truncate">{{ auth()->user()->name }}</p>
-                    <p class="text-[11px] text-zinc-500">Laravel 13 • 2026</p>
+                    <p class="text-[11px] text-zinc-500">Administrator • IRentPro</p>
                 </div>
                 <form method="POST" action="{{ route('logout') }}">
                     @csrf
